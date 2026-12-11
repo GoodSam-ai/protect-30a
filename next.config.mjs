@@ -15,6 +15,8 @@ const nextConfig = {
       { source: "/ecoguardian/", destination: "/ecoguardian/index.html" },
       { source: "/protect-our-bay", destination: "/protect-our-bay/index.html" },
       { source: "/protect-our-bay/", destination: "/protect-our-bay/index.html" },
+      { source: "/circle-k", destination: "/circle-k/index.html" },
+      { source: "/circle-k/", destination: "/circle-k/index.html" },
       { source: "/raven", destination: "/raven/index.html" },
       { source: "/raven/", destination: "/raven/index.html" },
       { source: "/advocacy/helen-mccall-park", destination: "/advocacy/helen-mccall-park/index.html" },
