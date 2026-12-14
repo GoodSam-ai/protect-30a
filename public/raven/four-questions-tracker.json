@@ -1,12 +1,12 @@
 {
-  "version": "1.6-followup-and-tentative-hearing",
-  "updated_at": "2026-11-13T22:15:00-06:00",
+  "version": "1.7-dec14-record-completeness",
+  "updated_at": "2026-12-14",
   "prepared_by": "ChatGPT for Doug Liles",
   "publication": "Public page; deployment verified separately",
   "meeting_status": {
     "last_verified": "The October 21 official recording contains a motion to move Raven to the Planning Commission without recommendation, requiring open questions and comments to be addressed before that step (1:37:13–1:38:55). It was seconded and put to a voice vote (1:39:04–1:39:35), after which the meeting moved to the next item. A certified numerical tally and voter identities have not been located. This is not final development approval.",
     "current_final_approval": "Not independently established",
-    "next_raven_hearing": "SOA November 13 newsletter attributes a tentative December 17, 2026, 9:00 a.m. Quasi-Judicial Special Magistrate hearing in the Freeport Board Room to County Planning. Project-specific county notice, participation rules and comment cutoff not independently verified.",
+    "next_raven_hearing": "Raven-specific date unverified. County general magistrate calendar lists December 17, 2026; December 11 local docket reporting identifies West Bay and Raim, not Raven. Prior SOA date was tentative; absence from secondary report is not proof of removal.",
     "comment_procedure": "County general virtual procedure requires registration at least 24 hours before a meeting and excludes virtual public comment at quasi-judicial hearings. Verify the specific notice, hearing classification, written submission route and cutoff before participating.",
     "sources": [
       "https://walton.civicweb.net/document/541646/",
@@ -14,7 +14,9 @@
       "https://walton.civicweb.net/document/540121/",
       "https://www.mywaltonfl.gov/1285/Planning-Department-Zoom-Webinars",
       "https://www.youtube.com/watch?v=PYtE_K2BTqE",
-      "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Id=7242"
+      "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Id=7242",
+      "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Id=7273",
+      "https://freeportflnews.com/walton-county-special-magistrate-brings-land-use-docket-to-freeport-december-17/"
     ],
     "recorded_action": {
       "meeting_date": "2026-10-21",
@@ -643,5 +645,90 @@
     "public_summary": "/records/updates/2026-11-13.html",
     "fees_authorized": false,
     "source_basis": "Original sent correspondence reviewed privately; no mailbox links published"
+  },
+  "record_completeness_2026_12_14": {
+    "project": "MAJ26-000007",
+    "status": "partial email-level inventory; official reconciliation pending",
+    "source_type": "Dated correspondence reviewed privately; no private mailbox links or underlying files published",
+    "submissions": [
+      {
+        "date": "2026-11-13",
+        "scope": "Historical Sandestin evidence",
+        "items": [
+          "Proposed drainage-standard change application",
+          "Court opinion",
+          "Stormwater review meeting notes",
+          "2010 agency correspondence",
+          "Professional engineering board document",
+          "Development application and settlement",
+          "Ordinance 89-9",
+          "1984 county resolution",
+          "DEP correspondence",
+          "County engineer hearing correspondence",
+          "Development order-related document",
+          "2014 agency-related exhibit"
+        ],
+        "county_file_status": "unverified"
+      },
+      {
+        "date": "2026-12-11",
+        "scope": "Earlier email: nine listed attachments",
+        "items": [
+          "Staff-response correspondence",
+          "2009 Dantin stormwater analysis",
+          "2009 special magistrate recommendation",
+          "1984 settlement agreement",
+          "Development-order-related exhibit",
+          "Before-and-after presentation",
+          "Sandestin PUD approval",
+          "Bay nitrogen-level document",
+          "1986 zoning board PUD approval"
+        ],
+        "county_file_status": "unverified"
+      },
+      {
+        "date": "2026-12-11",
+        "scope": "Three linked items in earlier message",
+        "items": [
+          "Sandestin NOPC material",
+          "Selective enforcement document",
+          "Additional historical document"
+        ],
+        "county_file_status": "staff reported inability to access certain linked submissions; specific link-level receipt not independently established"
+      },
+      {
+        "date": "2026-12-11",
+        "scope": "Later resend",
+        "items": [
+          "Stormwater presentation",
+          "2007 DCA letter",
+          "Driftwood Estates report"
+        ],
+        "county_file_status": "planner identified these three as visible on 2026-12-14 at 07:48 Central; formal filing/transmission unverified"
+      },
+      {
+        "date": "2026-12-11",
+        "scope": "Requested deposition records",
+        "items": [
+          "Four stormwater depositions"
+        ],
+        "county_file_status": "requested, not verified as supplied or transmitted"
+      }
+    ],
+    "limits": "Inventory based on attachment names and correspondence, not independent authentication, contents review, deduplication or proof of official exhibit inclusion. Unrelated image excluded; older attachments may overlap. No finding of deliberate exclusion or project violation.",
+    "follow_up": {
+      "date": "2026-12-14",
+      "reference": "26-1045",
+      "status": "sent; acknowledgment and production unverified",
+      "requests": [
+        "Project-specific notice and docket status",
+        "Participation and exhibit filing rules",
+        "Complete exhibit inventory and project-file inclusion",
+        "Existing records of missing/inaccessible documents and resubmission",
+        "Transmission to hearing officer"
+      ],
+      "fees_authorized": false,
+      "public_url": "https://waltoncountyfl.nextrequest.com/requests/26-1045"
+    }
   }
 }
