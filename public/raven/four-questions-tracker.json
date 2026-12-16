@@ -4,7 +4,7 @@
   "prepared_by": "ChatGPT for Doug Liles",
   "publication": "Public page; deployment verified separately",
   "meeting_status": {
-    "last_verified": "The October 21 official recording contains a motion to move Raven to the Planning Commission without recommendation, requiring open questions and comments to be addressed before that step (1:37:13–1:38:55). It was seconded and put to a voice vote (1:39:04–1:39:35), after which the meeting moved to the next item. A certified numerical tally and voter identities have not been located. This is not final development approval.",
+    "last_verified": "Unsigned November 12 Planning Commission draft minutes released December 15 under PRR 26-1045 record five votes for recommending denial, no votes against and one recusal. Approved minutes, final order and exhibit-by-exhibit record remain unverified. The October 21 recorded TRC action is preserved in recorded_action.",
     "current_final_approval": "Not independently established",
     "next_raven_hearing": "County Planning staff reported 2026-12-14: Raven is not on the 2026-12-17 docket; 2027-01-28 tentative. Project-specific notice, location, time, hearing classification, filing and participation deadlines unverified.",
     "comment_procedure": "County general virtual procedure requires registration at least 24 hours before a meeting and excludes virtual public comment at quasi-judicial hearings. Verify the specific notice, hearing classification, written submission route and cutoff before participating.",
@@ -66,6 +66,10 @@
           "summary": "SOA reports the Planning Commission did not recommend approval. Exact motion, vote and official disposition not independently verified.",
           "final_development_decision_established": false
         }
+      },
+      {
+        "updated_at": "2026-10-22",
+        "last_verified": "The October 21 official recording contains a motion to move Raven to the Planning Commission without recommendation, requiring open questions and comments to be addressed before that step (1:37:13–1:38:55). It was seconded and put to a voice vote (1:39:04–1:39:35), after which the meeting moved to the next item. A certified numerical tally and voter identities have not been located. This is not final development approval."
       }
     ],
     "planner_update": {
