@@ -1,12 +1,12 @@
 {
-  "version": "1.7-dec14-record-completeness",
-  "updated_at": "2026-12-14",
+  "version": "1.8-dec16-exhibit-readiness",
+  "updated_at": "2026-12-16",
   "prepared_by": "ChatGPT for Doug Liles",
   "publication": "Public page; deployment verified separately",
   "meeting_status": {
     "last_verified": "The October 21 official recording contains a motion to move Raven to the Planning Commission without recommendation, requiring open questions and comments to be addressed before that step (1:37:13–1:38:55). It was seconded and put to a voice vote (1:39:04–1:39:35), after which the meeting moved to the next item. A certified numerical tally and voter identities have not been located. This is not final development approval.",
     "current_final_approval": "Not independently established",
-    "next_raven_hearing": "Raven-specific date unverified. County general magistrate calendar lists December 17, 2026; December 11 local docket reporting identifies West Bay and Raim, not Raven. Prior SOA date was tentative; absence from secondary report is not proof of removal.",
+    "next_raven_hearing": "County Planning staff reported 2026-12-14: Raven is not on the 2026-12-17 docket; 2027-01-28 tentative. Project-specific notice, location, time, hearing classification, filing and participation deadlines unverified.",
     "comment_procedure": "County general virtual procedure requires registration at least 24 hours before a meeting and excludes virtual public comment at quasi-judicial hearings. Verify the specific notice, hearing classification, written submission route and cutoff before participating.",
     "sources": [
       "https://walton.civicweb.net/document/541646/",
@@ -56,6 +56,16 @@
         "updated_at": "2026-10-21T08:56:43-05:00",
         "last_verified": "The official October 21, 2026 TRC agenda lists Raven as item 8 at the meeting beginning at 9:00 a.m. CDT in the Freeport Board Room. Committee action, vote, conditions and final approval are not yet verified in this update. A request for approval is not an approval.",
         "next_raven_hearing": "October 21 TRC item 8; meeting begins 09:00 CDT, Freeport Board Room. Outcome and later hearing unverified."
+      },
+      {
+        "updated_at": "2026-12-14",
+        "next_raven_hearing": "Raven-specific date unverified. County general magistrate calendar lists December 17, 2026; December 11 local docket reporting identifies West Bay and Raim, not Raven. Prior SOA date was tentative; absence from secondary report is not proof of removal.",
+        "reported_november_12_outcome": {
+          "source": "https://mailchi.mp/soaowners/weekly-email-nov-132026",
+          "source_type": "Association newsletter; attributed report",
+          "summary": "SOA reports the Planning Commission did not recommend approval. Exact motion, vote and official disposition not independently verified.",
+          "final_development_decision_established": false
+        }
       }
     ],
     "planner_update": {
@@ -77,9 +87,9 @@
       "public_context_source": "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Id=7258"
     },
     "reported_november_12_outcome": {
-      "source": "https://mailchi.mp/soaowners/weekly-email-nov-132026",
-      "source_type": "Association newsletter; attributed report",
-      "summary": "SOA reports the Planning Commission did not recommend approval. Exact motion, vote and official disposition not independently verified.",
+      "source": "https://waltoncountyfl.nextrequest.com/requests/26-1045",
+      "source_type": "Unsigned county draft minutes released 2026-12-15, PRR 26-1045; document 76045861, pp. 5–6, corroborated by official recording",
+      "summary": "Five votes for recommendation of denial based on county engineering and stormwater noncompliance, zero against, one recusal (Dean Burgis, applicant engineer); moved by James Jaquess and seconded by Kristin Drohan. Draft, not approved minutes or final order.",
       "final_development_decision_established": false
     }
   },
@@ -261,7 +271,7 @@
       "answer_assessment": "Unresolved; no substantive response verified"
     }
   ],
-  "provenance": "Five supplied private collections and preserved project packet; official agenda/procedure checks. Public derivative excludes private correspondence and source headers. No new requests sent. October 21 status update by ChatGPT for Doug Liles based on official agenda and privately reviewed October 19 county acknowledgment and October 21 sent follow-up. October 16 historical assessments retained; no private correspondence reproduced. October 22 recording update at 10:11 CDT from official Walton County video PYtE_K2BTqE and auto-generated English captions. No certified vote, final approval or engineering-question closure asserted. October 22 follow-up-sent update at 11:49 CDT: current private Sent copy confirms dispatch at 11:44:07 CDT. Three separate response tracks and a hearing-preparation checklist added; no county acknowledgment, records production, deadline or issue closure inferred. October 22 at 14:01 CDT: privately reviewed current official planner reply received at 11:55 CDT. Added attributed November 12 Planning Commission schedule and planner characterization of no consensus; exact written language remains uncertain. No private correspondence, mailbox links or headers published. No certified disposition, exact participation deadline or engineering closure inferred. October 23 at 08:22 CDT: reviewed 07:48:46 CDT official planner forwarding acknowledgment. Engineering referral recorded separately from document delivery and issue acceptance; no private correspondence or personal data published. November 13: verified new sent follow-up and public SOA newsletter report; agency acknowledgment and official hearing disposition remain unverified. Historical fields retain original dates.",
+  "provenance": "Five supplied private collections and preserved project packet; official agenda/procedure checks. Public derivative excludes private correspondence and source headers. No new requests sent. October 21 status update by ChatGPT for Doug Liles based on official agenda and privately reviewed October 19 county acknowledgment and October 21 sent follow-up. October 16 historical assessments retained; no private correspondence reproduced. October 22 recording update at 10:11 CDT from official Walton County video PYtE_K2BTqE and auto-generated English captions. No certified vote, final approval or engineering-question closure asserted. October 22 follow-up-sent update at 11:49 CDT: current private Sent copy confirms dispatch at 11:44:07 CDT. Three separate response tracks and a hearing-preparation checklist added; no county acknowledgment, records production, deadline or issue closure inferred. October 22 at 14:01 CDT: privately reviewed current official planner reply received at 11:55 CDT. Added attributed November 12 Planning Commission schedule and planner characterization of no consensus; exact written language remains uncertain. No private correspondence, mailbox links or headers published. No certified disposition, exact participation deadline or engineering closure inferred. October 23 at 08:22 CDT: reviewed 07:48:46 CDT official planner forwarding acknowledgment. Engineering referral recorded separately from document delivery and issue acceptance; no private correspondence or personal data published. November 13: verified new sent follow-up and public SOA newsletter report; agency acknowledgment and official hearing disposition remain unverified. Historical fields retain original dates. December 16: added factual reconciliation of December 15 unsigned draft minutes and December 14 County Planning staff summary; new public exhibit-readiness tracker; private correspondence, requester-only access tokens and source attachments excluded.",
   "packet_sha256": "e20a31b6e70dae2b3901126574c001aa1c9721146c2f2b98151a884dd37fbf4b",
   "historical_evidence_cutoff": "2026-10-16",
   "public_comment_filing": {
@@ -730,5 +740,92 @@
       "fees_authorized": false,
       "public_url": "https://waltoncountyfl.nextrequest.com/requests/26-1045"
     }
+  },
+  "record_completeness_2026_12_16": {
+    "project": "MAJ26-000007",
+    "parcel": "Sandestin DRI Parcel 428",
+    "primary_objective": "Decision-maker receives complete, identifiable, accessible evidentiary record before the next hearing",
+    "status": "open; exhibit-level inventory, filing, packet inclusion, transmission and receipt unverified",
+    "source": {
+      "request": "26-1045",
+      "document_id": "76045861",
+      "document": "DRAFT_Planning Commission - Nov 12 2026 - Minutes.pdf",
+      "released": "2026-12-15",
+      "pages": "5–6",
+      "approved": false,
+      "url": "https://waltoncountyfl.nextrequest.com/requests/26-1045",
+      "recording": "https://www.youtube.com/watch?v=stNrJL8jkw8&t=13964s"
+    },
+    "minutes_evidence_categories": [
+      "Corrected staff report",
+      "TRC record",
+      "County engineering and stormwater noncompliance findings",
+      "Letters and public testimony"
+    ],
+    "item_level_manifest_available": false,
+    "priority_items": [
+      {
+        "title": "Stormwater presentation",
+        "count": 1,
+        "staff_visibility": "reported 2026-12-14",
+        "complete_version_verified": false,
+        "exhibit_id": null,
+        "formal_filing_verified": false,
+        "packet_inclusion_verified": false,
+        "transmission_verified": false,
+        "decision_maker_receipt_verified": false
+      },
+      {
+        "title": "2007 DCA letter",
+        "count": 1,
+        "staff_visibility": "reported 2026-12-14",
+        "complete_version_verified": false,
+        "exhibit_id": null,
+        "formal_filing_verified": false,
+        "packet_inclusion_verified": false,
+        "transmission_verified": false,
+        "decision_maker_receipt_verified": false
+      },
+      {
+        "title": "Driftwood Estates report (without appendices)",
+        "count": 1,
+        "staff_visibility": "reported 2026-12-14",
+        "complete_version_verified": false,
+        "exhibit_id": null,
+        "formal_filing_verified": false,
+        "packet_inclusion_verified": false,
+        "transmission_verified": false,
+        "decision_maker_receipt_verified": false
+      },
+      {
+        "title": "Requested stormwater depositions",
+        "count": 4,
+        "staff_visibility": "supply unverified",
+        "complete_version_verified": false,
+        "exhibit_id": null,
+        "formal_filing_verified": false,
+        "packet_inclusion_verified": false,
+        "transmission_verified": false,
+        "decision_maker_receipt_verified": false
+      }
+    ],
+    "priority_total": 7,
+    "staff_visible_reported": 3,
+    "formal_filing_and_receipt_verified": 0,
+    "additional_submissions": {
+      "date": "2026-12-15",
+      "attachment_occurrences": 8,
+      "unique_count": null,
+      "notes": "Apparent repeats; separate 2015 Driftwood technical memo; reconcile versions and appendices."
+    },
+    "gates": [
+      "Unique exhibit index; titles, dates, versions, page counts and appendices",
+      "Accessible and included in official project file",
+      "Identifiable in exhibit register or packet with disposition",
+      "Complete indexed packet transmitted to designated decision-maker",
+      "Decision-maker receipt and accessibility of same version verified",
+      "Official hearing notice, filing rules and deadlines confirmed; discrepancies addressed"
+    ],
+    "limits": "No inference of exclusion from missing proof. Staff email visibility does not establish filing, admission, transmittal or receipt. Draft minutes are not approved or final. Private source correspondence and access links are not published."
   }
 }
