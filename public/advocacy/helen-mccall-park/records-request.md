@@ -1,5 +1,7 @@
 # Draft — not sent
 
+Updated December 11, 2026. Original filing not verified.
+
 
 Subject: Public records request — Helen McCall Park Expansion Phase 1 and prolonged partial closure
 
@@ -21,11 +23,11 @@ Please produce readily available documents in items 1–7 first, separately from
 
 6. Public input and notice: Notices, workshop records, presentations, public comments, surveys, outreach, and communications with recreation organizations or residents specifically concerning closure duration, loss of amenity access, and alternatives. Include records showing what closure information was presented to commissioners and the public before approval, specifically any notice or presentation disclosing the expected prolonged closure rather than only the proposed field improvements.
 
-7. Recent playground surfacing: Contract 26-08, approved June 30, 2026 for $142,446, including scope/location plans, installation and acceptance dates, payments, and records addressing whether that surfacing lies within the closure area and will be protected, retained, removed, or replaced.
+7. Recent playground surfacing: Contract 26-08, approved June 30, 2026 for $142,446, including September 22 change order 01 (proposed increase to $149,644), subsequent schedule and vendor communications, and scope/location plans, installation and acceptance dates, payments, and records addressing whether that surfacing lies within the closure area and will be protected, retained, removed, or replaced.
 
-For correspondence in items 3 and 6, please limit the search to January 1 through October 13, 2026, involving County Administration, Parks and Recreation, Engineering, Purchasing, and commissioners or their staff, where the subject concerns Helen McCall Park’s closure, phasing, continued access, or reopening. For other categories, please provide the existing project records through October 13, 2026, including earlier approvals and studies.
+For correspondence in items 3 and 6, please limit the search to January 1 through December 11, 2026, involving County Administration, Parks and Recreation, Engineering, Purchasing, and commissioners or their staff, where the subject concerns Helen McCall Park’s closure, phasing, continued access, or reopening. For other categories, please provide the existing project records through December 11, 2026, including earlier approvals and studies.
 
-Please prioritize the closure authorization and schedule, complete white paper, August 25 award minutes and contract, and total project budget, and provide records in rolling batches. Native electronic files or searchable PDFs are preferred; links to the exact responsive public documents are acceptable. Duplicate copies need not be produced.
+Please include the October 28 construction notice and underlying approvals, any November 23 agent affidavit and associated permit records, and current schedules and change orders. Please prioritize the closure authorization and schedule, complete white paper, August 25 award minutes and contract, and total project budget, and provide records in rolling batches. Native electronic files or searchable PDFs are preferred; links to the exact responsive public documents are acceptable. Duplicate copies need not be produced.
 
 This request seeks existing records and does not ask the County to create a new analysis or answer a questionnaire. If no responsive records are located for a category, please identify that category in your response. If another custodian holds responsive records, please identify that custodian or route the relevant portion appropriately.
 
