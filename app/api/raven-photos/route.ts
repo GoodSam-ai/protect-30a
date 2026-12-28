@@ -25,11 +25,12 @@ async function files() {
   const storage = createSupabaseAdminClient().storage;
   let result = await storage.getBucket(bucket);
   if (result.error && /not found|does not exist/i.test(result.error.message)) {
-    await storage.createBucket(bucket, {
+    const setup = await storage.createBucket(bucket, {
       public: false,
       fileSizeLimit: 3500000,
       allowedMimeTypes: ["application/json"],
     });
+    if (setup.error) console.warn("Raven private bucket setup failed");
     result = await storage.getBucket(bucket);
   }
   if (result.error || result.data?.public !== false)
@@ -159,6 +160,31 @@ export async function GET(req: Request) {
     const key = q.get("key");
     if (key !== null && !listing(key)) return fail("Invalid photo reference.");
     const store = await files();
+    if (q.has("ready")) {
+      // One small, nonresident storage fixture outside both report folders.
+      const path = "system/photo-check-v1.json";
+      const marker = '{"version":1}';
+      let check = await store.download(path);
+      if (!check.data) {
+        const write = await store.upload(path, Buffer.from(marker), {
+          contentType: "application/json",
+          upsert: false,
+        });
+        if (write.error)
+          console.warn(
+            "Raven storage readiness check: marker write unavailable",
+          );
+        check = await store.download(path);
+      }
+      if (!check.data || (await check.data.text()) !== marker)
+        return unavailable();
+      const list = await store.list("published", { limit: 1 });
+      if (list.error) return unavailable();
+      return Response.json(
+        { ready: true },
+        { headers: { "Cache-Control": "public, max-age=60, s-maxage=300" } },
+      );
+    }
     if (key) {
       const { data, error } = await store.download(folder + "/" + key);
       if (error || !data) return fail("Photo unavailable.", 404);
@@ -192,6 +218,13 @@ export async function GET(req: Request) {
       next: data.length === 100 ? offset + 100 : null,
     });
   } catch {
+    console.error(
+      "Raven listing unavailable",
+      process.env.SUPABASE_SERVICE_ROLE_KEY &&
+        process.env.NEXT_PUBLIC_SUPABASE_URL
+        ? "storage or authorization"
+        : "configuration",
+    );
     return unavailable();
   }
 }

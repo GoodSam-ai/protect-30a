@@ -140,3 +140,9 @@ it("limits repeated attempts", async () => {
   for (let i = 0; i < 12; i++) await POST(req({}, "POST", origin, "burst"));
   expect((await POST(req(sample, "POST", origin, "burst"))).status).toBe(429);
 });
+it("checks storage once without putting fixtures on the map", async () => {
+  for (let i = 0; i < 2; i++)
+    expect(await (await get("ready=1")).json()).toEqual({ ready: true });
+  expect([...state.db.keys()]).toEqual(["system/photo-check-v1.json"]);
+  expect((await (await get()).json()).items).toEqual([]);
+});

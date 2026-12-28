@@ -390,25 +390,27 @@ export default function PhotoMap() {
               Share a photo you took. Check the date and pin, then send it to
               Protect30A for review.
             </p>
-            <label className="choose">
-              <Camera size={22} />
-              {busy
-                ? "Working…"
-                : photo
-                  ? "Choose a different photo"
-                  : "Submit your flooding photo"}
-              <input
-                type="file"
-                aria-label="Choose a flooding photo"
-                accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/avif,.heic,.heif"
-                disabled={busy}
-                onChange={(e) => {
-                  const f = e.target.files?.[0];
-                  e.target.value = "";
-                  if (f) void choose(f);
-                }}
-              />
-            </label>
+            {!loading && !error && (
+              <label className="choose">
+                <Camera size={22} />
+                {busy
+                  ? "Working…"
+                  : photo
+                    ? "Choose a different photo"
+                    : "Submit your flooding photo"}
+                <input
+                  type="file"
+                  aria-label="Choose a flooding photo"
+                  accept="image/jpeg,image/png,image/webp,image/heic,image/heif,image/avif,.heic,.heif"
+                  disabled={busy}
+                  onChange={(e) => {
+                    const f = e.target.files?.[0];
+                    e.target.value = "";
+                    if (f) void choose(f);
+                  }}
+                />
+              </label>
+            )}
             <small>
               Up to 25 MB · JPEG, PNG or phone photos your browser can open
             </small>
