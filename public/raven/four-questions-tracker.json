@@ -1,12 +1,12 @@
 {
-  "version": "1.8-dec16-exhibit-readiness",
-  "updated_at": "2026-12-16",
+  "version": "1.9-dec28-records-hearing",
+  "updated_at": "2026-12-28",
   "prepared_by": "ChatGPT for Doug Liles",
   "publication": "Public page; deployment verified separately",
   "meeting_status": {
     "last_verified": "Unsigned November 12 Planning Commission draft minutes released December 15 under PRR 26-1045 record five votes for recommending denial, no votes against and one recusal. Approved minutes, final order and exhibit-by-exhibit record remain unverified. The October 21 recorded TRC action is preserved in recorded_action.",
     "current_final_approval": "Not independently established",
-    "next_raven_hearing": "County Planning staff reported 2026-12-14: Raven is not on the 2026-12-17 docket; 2027-01-28 tentative. Project-specific notice, location, time, hearing classification, filing and participation deadlines unverified.",
+    "next_raven_hearing": "County Planning on December 14 identified January 28, 2027 as tentative and requested follow-up after January 1. The final December 17 agenda lists West Bay and Raim only. Raven-specific notice, time, place and filing rules remain unverified.",
     "comment_procedure": "County general virtual procedure requires registration at least 24 hours before a meeting and excludes virtual public comment at quasi-judicial hearings. Verify the specific notice, hearing classification, written submission route and cutoff before participating.",
     "sources": [
       "https://walton.civicweb.net/document/541646/",
@@ -831,5 +831,34 @@
       "Official hearing notice, filing rules and deadlines confirmed; discrepancies addressed"
     ],
     "limits": "No inference of exclusion from missing proof. Staff email visibility does not establish filing, admission, transmittal or receipt. Draft minutes are not approved or final. Private source correspondence and access links are not published."
+  },
+  "records_review_2026_12_28": {
+    "project": "MAJ26-000007",
+    "county_agenda": "https://walton.civicweb.net/Portal/MeetingInformation.aspx?Id=7273",
+    "requests": [
+      {
+        "id": "26-893",
+        "closed": "2026-11-19",
+        "listed_pdfs_accounted_for": 50
+      },
+      {
+        "id": "26-1045",
+        "closed": "2026-12-14",
+        "closure_reason": "County reported no responsive records.",
+        "later_release": "2026-12-15",
+        "document": "Unsigned draft minutes of November 12 Planning Commission meeting",
+        "document_id": "76045861",
+        "timing_explanation_verified": false,
+        "follow_up": "County advised submitting a new request for later records."
+      }
+    ],
+    "unverified": [
+      "Approved minutes",
+      "Separate written recommendation",
+      "Final order",
+      "Raven hearing notice and filing instructions",
+      "Exhibit inventory and delivery to the magistrate"
+    ],
+    "sources": "December 14 county closure and scheduling notices, December 15 release notice, final December 17 Special Magistrate agenda and earlier document review. No inference of exclusion or intent."
   }
 }
