@@ -1,0 +1,268 @@
+body:has(.rphotos) {
+  background: #f2f5ee;
+  margin: 0;
+}
+.rphotos {
+  font:
+    17px/1.55 system-ui,
+    sans-serif;
+  color: #163f3a;
+  max-width: 920px;
+  margin: auto;
+  padding: 0 18px 45px;
+  overflow-wrap: anywhere;
+}
+.rphotos * {
+  box-sizing: border-box;
+}
+.rphotos nav,
+.rphotos h2,
+.rphotos h3,
+.rphotos nav a,
+.rphotos .choose {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.rphotos nav {
+  justify-content: space-between;
+  padding: 18px 1px;
+}
+.rphotos nav strong {
+  font:
+    bold 22px Georgia,
+    serif;
+}
+.rphotos a {
+  color: #13665e;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rphotos header {
+  background: linear-gradient(120deg, #123b37, #14635d);
+  color: white;
+  padding: clamp(20px, 4vw, 42px);
+  border-radius: 20px;
+}
+.rphotos .eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #bfe9db;
+}
+.rphotos h1 {
+  font:
+    600 clamp(34px, 5vw, 49px)/1.08 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin: 12px 0;
+}
+.rphotos header a {
+  color: white;
+}
+.rphotos p {
+  margin: 10px 0 16px;
+}
+.rphotos section {
+  background: #fff;
+  margin: 18px 0;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #dae2d9;
+  border-radius: 18px;
+}
+.rphotos h2 {
+  font:
+    700 clamp(23px, 3vw, 30px)/1.16 Georgia,
+    serif;
+  margin: 0;
+}
+.rphotos h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 16px 0 8px;
+}
+.rphotos h2 svg {
+  flex-shrink: 0;
+}
+.rphotos small,
+.rphotos footer {
+  display: block;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.rphotos button,
+.rphotos .choose {
+  background: #15665e;
+  color: white;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  font: 700 16px/1.4 system-ui;
+  cursor: pointer;
+  margin: 6px 5px 6px 0;
+}
+.rphotos .choose {
+  position: relative;
+  width: fit-content;
+  background: #ffda93;
+  color: #153f3a;
+  overflow: hidden;
+}
+.rphotos .choose input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  opacity: 0;
+}
+.rphotos :focus-visible,
+.rphotos .choose:focus-within {
+  outline: 3px solid #ca7723;
+  outline-offset: 3px;
+}
+.rphotos .cancel {
+  background: #e4efeb;
+  color: #16443e;
+}
+.rphotos button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.rphotos .fmap {
+  height: clamp(295px, 42vh, 470px);
+  border: 1px solid #aacac0;
+  border-radius: 12px;
+  isolation: isolate;
+  z-index: 0;
+  background: #dcebe8;
+}
+.rphotos .flood-pin {
+  background: #a23a16;
+  border: 3px solid white;
+  color: white;
+  font: bold 16px/28px system-ui;
+  text-align: center;
+  border-radius: 100%;
+  box-shadow: 0 2px 6px #1338;
+}
+.rphotos .leaflet-control-attribution {
+  font-size: 10px;
+}
+.rphotos .preview,
+.rphotos dialog img {
+  display: block;
+  max-height: 55vh;
+  width: 100%;
+  object-fit: contain;
+  background: #e6efe9;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+.rphotos .preview {
+  max-height: 190px;
+}
+.rphotos fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.rphotos form label {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 14px 0 7px;
+}
+.rphotos form input:not([type="checkbox"]):not([hidden]) {
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #87a39d;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 10px 8px;
+  margin-top: 5px;
+  font: 16px system-ui;
+  background: white;
+  color: #163f3a;
+}
+.rphotos .coords,
+.rphotos .thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.rphotos .permission {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 14px;
+  background: #eef4eb;
+  border-radius: 12px;
+  font-weight: 500;
+}
+.rphotos input[type="checkbox"] {
+  flex: none;
+  width: 23px;
+  height: 23px;
+  accent-color: #15665e;
+}
+.rphotos .thumbs {
+  grid-template-columns: repeat(auto-fill, minmax(min(145px, 100%), 1fr));
+}
+.rphotos .thumbs button {
+  padding: 0 0 8px;
+  overflow: hidden;
+  font-size: 14px;
+  margin: 0;
+}
+.rphotos .thumbs img {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  display: block;
+  margin: 0 0 8px;
+}
+.rphotos dialog {
+  width: min(92vw, 720px);
+  max-height: 90dvh;
+  border: 0;
+  border-radius: 16px;
+  margin: auto;
+  padding: 16px;
+  color: inherit;
+  background: white;
+  overflow: auto;
+}
+.rphotos dialog::backdrop {
+  background: #062925bb;
+}
+.rphotos dialog .close {
+  position: sticky;
+  top: 0;
+  float: right;
+  margin: 0;
+}
+.rphotos [role="alert"] {
+  background: #fff3da;
+  padding: 12px;
+}
+@media (max-width: 480px) {
+  .rphotos {
+    padding: 0 10px 24px;
+    font-size: 16px;
+  }
+  .rphotos nav {
+    padding: 14px 5px;
+  }
+  .rphotos .choose {
+    justify-content: center;
+    width: 100%;
+    padding: 13px 6px;
+  }
+  .rphotos .coords {
+    gap: 6px;
+  }
+}
